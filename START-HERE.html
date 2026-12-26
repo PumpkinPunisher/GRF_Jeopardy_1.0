@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GRF Jeopardies: setup guide</title>
+<style>body{margin:0;background:#f8f6f2;color:#241c2d;font:17px/1.6 "Avenir Next",system-ui,sans-serif}main{max-width:720px;margin:auto;padding:2rem 1.2rem 4rem}h1{line-height:1.15;margin:.2em 0}h2{margin:2.4rem 0 .5rem;padding-top:1.2rem;border-top:1px solid #ddd3e8}h3{margin:1.5rem 0 .2rem}li{margin:.4rem 0}code{background:#eee8fa;border-radius:.3em;padding:.1em .35em;overflow-wrap:anywhere}.note{background:#fff;border:1px solid #ddd3e8;border-radius:.7rem;padding:.8rem 1rem}a{color:#593887}</style></head><body><main>
+<h1>GRF Jeopardies: setup guide</h1>
+<p><a href="#publish">1. Put it online</a> · <a href="#install">2. Install it</a> · <a href="#share">3. Share it</a> · <a href="#good">Good to know</a></p>
+
+<h2 id="publish">1. Put it online (free, about 10 minutes, once)</h2>
+<p>Use a computer for this part.</p>
+<ol>
+<li>Unzip the download. You should see 8 files, including <code>index.html</code> and <code>sw.js</code>. Do not rename them.</li>
+<li>Go to <a href="https://github.com">github.com</a> and sign in, or create a free account and confirm your email address.</li>
+<li>Click the <b>+</b> at the top right, then <b>New repository</b>.</li>
+<li>Name it <code>grf-jeopardies</code>, choose <b>Public</b>, and click <b>Create repository</b>. (Free accounts need Public for GitHub Pages.)</li>
+<li>On the next page click <b>uploading an existing file</b>. If you don't see it, use <b>Add file</b> → <b>Upload files</b>.</li>
+<li>Open the unzipped folder, select <b>all 8 files</b>, and drag them into the browser. Drag the files, not the folder and not the ZIP. Wait for all of them to finish.</li>
+<li>Click <b>Commit changes</b>.</li>
+<li>Click <b>Settings</b> along the top of the repository, then <b>Pages</b> in the left sidebar.</li>
+<li>Under <b>Build and deployment</b>, set <b>Source</b> to <b>Deploy from a branch</b>. Choose the branch <b>main</b> and the folder <b>/ (root)</b>, then click <b>Save</b>.</li>
+<li>Wait a few minutes and refresh the page. Your address appears at the top. It looks like <code>https://YOUR-NAME.github.io/grf-jeopardies/</code></li>
+</ol>
+<p class="note"><b>Seeing “404”?</b> Wait a few more minutes. If it stays, check that <code>index.html</code> is on the repository's first page and not inside a folder.</p>
+
+<h2 id="install">2. Install it</h2>
+<p>Open your <code>github.io</code> address on the device and follow its steps. Then open the installed app <b>once while online</b>, wait a few seconds, and it is ready to work offline.</p>
+<h3>iPhone and iPad (Safari)</h3>
+<ol><li>Tap <b>Share</b> (the square with an arrow). If you don't see it, tap <b>•••</b> first.</li><li>Scroll down and tap <b>Add to Home Screen</b>. You may need <b>View More</b>.</li><li>If you see <b>Open as Web App</b>, leave it on. Tap <b>Add</b>.</li></ol>
+<h3>Android (Chrome)</h3>
+<ol><li>Tap <b>⋮</b> at the top right.</li><li>Tap <b>Add to Home screen</b>, then <b>Install</b>.</li></ol>
+<h3>Mac</h3>
+<ul><li><b>Safari</b> (macOS Sonoma 14 or newer): <b>File</b> → <b>Add to Dock</b> → <b>Add</b>.</li><li><b>Chrome</b>: click the install icon in the address bar, or <b>⋮</b> → <b>Cast, save, and share</b> → <b>Install page as app</b>.</li></ul>
+<h3>Windows</h3>
+<ul><li><b>Edge</b>: click the install icon in the address bar, or <b>…</b> → <b>Apps</b> → <b>Install this site as an app</b>. (Newer versions may put this under <b>More tools</b>.)</li><li><b>Chrome</b>: same steps as Chrome on Mac.</li></ul>
+
+<h2 id="share">3. Share it</h2>
+<ul>
+<li><b>Share the app:</b> send people your <code>github.io</code> address. They can play in the browser right away, or install it with the steps above. They don't need an account.</li>
+<li><b>Send these instructions:</b> add <code>START-HERE.html#install</code> to the end of your address.</li>
+<li><b>Share a game you made:</b> the address shares the app, not your games. In the editor click <b>Export Game</b> and send the file. The other person clicks <b>Import Game</b>, then <b>Save and Finish</b>.</li>
+</ul>
+
+<h2 id="good">Good to know</h2>
+<ul>
+<li><b>Bring your existing games with you.</b> Games made in the old HTML file do not move over by themselves. Export each one there and import it in the new app.</li>
+<li><b>Games stay on one device, in one place.</b> There is no account or sync. An installed app can also keep separate games from the browser it came from, especially on iPhone and iPad. Install first, then build your games in the installed app.</li>
+<li><b>Keep backups.</b> Clearing browser data or removing the app can erase saved games. Export the ones you care about.</li>
+<li><b>Fact checking needs the internet.</b> Everything else works offline. It uses the free, no-login limits of Parallel and Firecrawl. If a limit is reached, the app says so. Try again later, or use AI review.</li>
+<li><b>Your page is public.</b> Anyone with the address can open the app. They cannot see your games.</li>
+<li><b>Updating the app:</b> upload a new <code>index.html</code> to the same repository (<b>Add file</b> → <b>Upload files</b>). After a few minutes, open the app online and it picks up the new version. The new file must keep the few added app lines: one group just after <code>&lt;title&gt;</code>, one just before <code>&lt;/body&gt;</code>.</li>
+</ul>
+</main></body></html>
